@@ -399,8 +399,8 @@ def plot_deltas(deltas, metric, path):
     )
 
     ax.set_title(
-        f"Adult calibration: development-set {metric} "
-        "differences, paired 95% bootstrap CIs"
+        f"Adult: Cross-Fitted {metric} Changes (95% CI)",
+        fontsize=12
     )
 
     fig.tight_layout()
