@@ -1,0 +1,40 @@
+BANK DEVELOPMENT ONLY; TEST SET UNTOUCHED
+Train/cal/test: 27126/9042/9043
+Logistic: {'model__C': 1}, mean CV NLL=0.309476, SE=0.002805
+Forest: {'model__max_depth': 16, 'model__min_samples_leaf': 2}, mean CV NLL=0.296792, SE=0.002466
+NLL clipped to [1e-6, 1-1e-6].
+Calibration cross-fitted on 5 folds; paired bootstrap 1000 resamples.
+
+CROSS-FITTED SCORES:
+              model   method      nll  cost_1_1  cost_1_5  cost_5_1
+Logistic regression      Raw 0.306285  0.107277  0.412851  0.119221
+Logistic regression    Platt 0.306529  0.107609  0.413294  0.119443
+Logistic regression Isotonic 0.312341  0.106614  0.418160  0.117452
+      Random forest      Raw 0.291592  0.106282  0.358217  0.116567
+      Random forest    Platt 0.294835  0.105176  0.372263  0.125194
+      Random forest Isotonic 0.292063  0.105286  0.366401  0.116788
+
+CONSTANT-DECISION BENCHMARKS:
+cost_ratio  always_no_cost  always_yes_cost
+       1:1        0.117010         0.882990
+       1:5        0.585048         0.882990
+       5:1        0.117010         4.414952
+
+PAIRED CALIBRATED-MINUS-RAW CHANGES:
+              model calibration metric cost_ratio  delta_vs_raw    ci_low  ci_high
+Logistic regression       Platt    NLL                 0.000244  0.000008 0.000483
+Logistic regression       Platt   Cost        1:1      0.000332 -0.000553 0.001217
+Logistic regression       Platt   Cost        1:5      0.000442 -0.001770 0.002433
+Logistic regression       Platt   Cost        5:1      0.000221 -0.000664 0.001659
+Logistic regression    Isotonic    NLL                 0.006056  0.002204 0.011416
+Logistic regression    Isotonic   Cost        1:1     -0.000664 -0.002322 0.000995
+Logistic regression    Isotonic   Cost        1:5      0.005309 -0.001993 0.013274
+Logistic regression    Isotonic   Cost        5:1     -0.001770 -0.005309 0.001106
+      Random forest       Platt    NLL                 0.003243  0.001327 0.005136
+      Random forest       Platt   Cost        1:1     -0.001106 -0.003207 0.000885
+      Random forest       Platt   Cost        1:5      0.014046  0.005862 0.023778
+      Random forest       Platt   Cost        5:1      0.008626  0.002765 0.014822
+      Random forest    Isotonic    NLL                 0.000472 -0.001889 0.004089
+      Random forest    Isotonic   Cost        1:1     -0.000995 -0.003539 0.001438
+      Random forest    Isotonic   Cost        1:5      0.008184  0.001327 0.014930
+      Random forest    Isotonic   Cost        5:1      0.000221 -0.001440 0.002212
