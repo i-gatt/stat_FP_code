@@ -1,0 +1,17 @@
+model,calibration,metric,cost_ratio,delta_vs_raw,ci_low,ci_high
+Logistic regression,Platt,NLL,,-0.03439506787868164,-0.040466081777653644,-0.028411289299231954
+Logistic regression,Platt,Cost,1:1,0.0,0.0,0.0
+Logistic regression,Platt,Cost,1:5,-0.012054855120548552,-0.02842844503428445,0.003981420039814201
+Logistic regression,Platt,Cost,5:1,0.0,0.0,0.0
+Logistic regression,Isotonic,NLL,,-0.03337871983445927,-0.03959806323628766,-0.026835895424160892
+Logistic regression,Isotonic,Cost,1:1,0.00011059500110595002,0.0,0.00033178500331785003
+Logistic regression,Isotonic,Cost,1:5,-0.023335545233355452,-0.043798385312983856,-0.002427560274275608
+Logistic regression,Isotonic,Cost,5:1,0.0,0.0,0.0
+Random forest,Platt,NLL,,-0.02871615011464288,-0.03402456251742836,-0.023518528328472513
+Random forest,Platt,Cost,1:1,0.0,0.0,0.0
+Random forest,Platt,Cost,1:5,-0.00475558504755585,-0.017252820172528202,0.006306679938066797
+Random forest,Platt,Cost,5:1,0.0,0.0,0.0
+Random forest,Isotonic,NLL,,-0.02754549857724207,-0.03322023597488791,-0.02164603604942097
+Random forest,Isotonic,Cost,1:1,0.0,0.0,0.0
+Random forest,Isotonic,Cost,1:5,-0.007520460075204601,-0.0255557398805574,0.011059500110595002
+Random forest,Isotonic,Cost,5:1,0.0,0.0,0.0
